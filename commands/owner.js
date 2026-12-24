@@ -1,0 +1,1 @@
+module.exports={name:"owner",run:async(sock,msg)=>{ await sock.sendMessage(msg.key.remoteJid,{text:`👑 Owner: Collins Junior\n📱 wa.me/254712609551\n🤖 Bot: CJR MD\n> Powered By CJR MD`},{quoted:msg}) }}

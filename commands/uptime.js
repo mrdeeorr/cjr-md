@@ -1,0 +1,1 @@
+module.exports={name:"uptime",run:async(sock,msg)=>{ const u=process.uptime(); await sock.sendMessage(msg.key.remoteJid,{text:`⏱️ Uptime: ${Math.floor(u/3600)}h ${Math.floor((u%3600)/60)}m`},{quoted:msg}) }}

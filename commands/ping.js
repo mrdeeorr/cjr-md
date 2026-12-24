@@ -1,0 +1,1 @@
+module.exports={name:"ping",run:async(sock,msg)=>{ const s=Date.now(); await sock.sendMessage(msg.key.remoteJid,{text:"🏓 Pong..."},{quoted:msg}); await sock.sendMessage(msg.key.remoteJid,{text:`⚡ CJR MD Speed: ${Date.now()-s}ms`},{quoted:msg}) }}
