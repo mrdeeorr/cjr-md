@@ -1,9 +1,9 @@
 module.exports = {
   botName: "CJR MD",
-  owner: "254712609551",
-  ownerName: "Collins Junior",
+  owner: "254XXXXXXXXX", // PUT YOUR NUMBER HERE
+  ownerName: "Your Name",
   prefix: ".",
-  groqKey: "gsk_PASTE_HERE",
+  groqKey: "gsk_PASTE_YOUR_KEY_HERE",
   autoViewStatus: true,
   autoReactStatus: true,
   antiDelete: true,
