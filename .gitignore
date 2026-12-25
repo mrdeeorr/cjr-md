@@ -1,4 +1,7 @@
 node_modules/
 session/
+config.js
+coins.json
+.env
 cjr.log
 song.webm
